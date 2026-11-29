@@ -2456,6 +2456,15 @@
     --on-accent: #06182a;
     --fg: #eaf4ff; --fg-muted: #9db6d2;
   }
+  html[data-season="spring"] {
+    --h: 335; --sk: 1.0;
+    --accent: #ff9ec7; --accent-rgb: 255 158 199; --accent-deep: #d9588f;
+    --accent2: #8fd96b; --accent2-rgb: 143 217 107;
+    --badge: #ff9ec7; --badge-rgb: 255 158 199; --badge2: #5fb34a;
+    --on-accent: #2a0a18;
+    --fg: #fff0f6; --fg-muted: #c9a3b6;
+  }
+  html[data-season="spring"] .app-header { border-bottom: 2px solid rgb(143 217 107 / 0.5); }
   html[data-season="winter"] .app-header { border-bottom: 2px solid rgb(95 180 240 / 0.5); }
   html[data-season="christmas"] .app-header { border-bottom: 2px solid rgb(47 158 100 / 0.55); }
   html[data-season="thanksgiving"] .app-header { border-bottom: 2px solid rgb(232 105 42 / 0.5); }
@@ -3175,11 +3184,16 @@ const SEASONS = {
   winter: {
     id: "winter", emoji: "❄️", badge: "❄️ WINTER SPECIAL", og: "og-winter.png", fx: "snow",
     p: { bg: "#06101c", bg2: "#0c1c30", panel: "#0e1e34", line: "#274868", accent: "#8fd3ff", accent2: "#5fb4f0", badge: "#8fd3ff", fg: "#eaf4ff", muted: "#9db6d2", third: "#c8e6ff" }
+  },
+  spring: {
+    id: "spring", emoji: "🌸", badge: "🌸 SPRING SPECIAL", og: "og-spring.png", fx: "leaves",
+    p: { bg: "#140a12", bg2: "#241320", panel: "#22121e", line: "#573049", accent: "#ff9ec7", accent2: "#8fd96b", badge: "#ff9ec7", fg: "#fff0f6", muted: "#c9a3b6", third: "#ffd1e3", petals: ["#ffb7d5", "#ff9ec7", "#ffd1e3", "#f78fb8", "#ffe3ef"] }
   }
 };
 // [month (1-12), lastDay, seasonId]: first row whose (month, lastDay) is on/after today wins.
 const SEASON_TABLE = [
   [3, 15, "winter"],
+  [5, 31, "spring"],
   [10, 31, "halloween"],
   [11, 30, "thanksgiving"],
   [12, 31, "christmas"]
@@ -3202,7 +3216,7 @@ document.documentElement.setAttribute("data-season", SEASON.id);
   const tc = document.querySelector('meta[name="theme-color"]');
   if (tc) tc.setAttribute("content", SEASON.p.bg);
   // Case data may carry a seasonal badge; the player's season wins.
-  const re = /\p{Extended_Pictographic}️?\s*(HALLOWEEN|THANKSGIVING|HARVEST|CHRISTMAS|WINTER)( SPECIAL)?/u;
+  const re = /\p{Extended_Pictographic}️?\s*(HALLOWEEN|THANKSGIVING|HARVEST|CHRISTMAS|WINTER|SPRING)( SPECIAL)?/u;
   ["caseTag", "cdBadge", "cdActiveBadge"].forEach(id => {
     const el = document.getElementById(id);
     if (!el) return;
@@ -3225,7 +3239,7 @@ document.documentElement.setAttribute("data-season", SEASON.id);
   resize(); addEventListener("resize", resize);
   const kind = SEASON.fx, rnd = (a, b) => a + Math.random() * (b - a);
   const N = kind === "fog" ? 9 : kind === "leaves" ? 16 : 30;
-  const leafCols = ["#e8692a", "#c2410c", "#ffb547", "#a3471b", "#d98a2b"];
+  const leafCols = SEASON.p.petals || ["#e8692a", "#c2410c", "#ffb547", "#a3471b", "#d98a2b"];
   const make = (top) => kind === "fog"
     ? { x: rnd(-0.2, 1.2) * W, y: rnd(0.15, 1.05) * H, r: rnd(140, 320), vx: rnd(-8, 8), a: rnd(0.035, 0.075), c: Math.random() < 0.5 ? "180,92,255" : "255,122,26" }
     : kind === "leaves"

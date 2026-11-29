@@ -1260,6 +1260,267 @@
      ]
     }
    ]
+  },
+  {
+   "id": "spring",
+   "start": "03-16",
+   "end": "05-31",
+   "badge": "🌸 SPRING SPECIAL",
+   "label": "Spring",
+   "themes": [
+    {
+     "key": "cherryblossoms",
+     "name": "Cherry Blossoms",
+     "short": "CHERRY BLOSSOMS",
+     "queries": [
+      "cherry blossom",
+      "sakura",
+      "cherry blossoms park"
+     ],
+     "match": "cherry|sakura|blossom",
+     "prompts": [
+      "a path under a cherry tree in full bloom",
+      "pink cherry blossoms over a quiet canal",
+      "a park with blooming sakura trees and people walking",
+      "a single cherry tree in bloom beside a temple"
+     ],
+     "cats": [
+      "Cherry blossoms",
+      "Prunus serrulata"
+     ]
+    },
+    {
+     "key": "tulips",
+     "name": "Tulip Fields",
+     "short": "TULIP FIELDS",
+     "queries": [
+      "tulip field",
+      "tulips",
+      "tulip garden"
+     ],
+     "match": "tulip|tulp",
+     "prompts": [
+      "rows of red and yellow tulips in a flat field",
+      "a garden bed of mixed tulips in morning light",
+      "a tulip field with a farmhouse in the distance",
+      "a close row of purple tulips in a park"
+     ],
+     "cats": [
+      "Tulip fields",
+      "Tulips"
+     ]
+    },
+    {
+     "key": "wildflowers",
+     "name": "Wildflower Meadows",
+     "short": "WILDFLOWERS",
+     "queries": [
+      "wildflower meadow",
+      "wildflowers spring",
+      "flower meadow"
+     ],
+     "match": "wildflower|meadow|flower",
+     "prompts": [
+      "a meadow full of wildflowers on a hillside",
+      "poppies and daisies in a grassy field",
+      "a roadside verge thick with spring wildflowers",
+      "a mountain meadow with yellow and white flowers"
+     ],
+     "cats": [
+      "Meadows",
+      "Wildflowers"
+     ]
+    },
+    {
+     "key": "daffodils",
+     "name": "Daffodils",
+     "short": "DAFFODILS",
+     "queries": [
+      "daffodils",
+      "daffodil field",
+      "narcissus spring"
+     ],
+     "match": "daffodil|narcissus|jonquil",
+     "prompts": [
+      "a lawn covered in yellow daffodils",
+      "daffodils along a stone wall",
+      "a clump of daffodils beside a garden path",
+      "daffodils under bare trees in early spring"
+     ],
+     "cats": [
+      "Narcissus pseudonarcissus",
+      "Daffodils"
+     ]
+    },
+    {
+     "key": "bluebells",
+     "name": "Bluebell Woods",
+     "short": "BLUEBELL WOODS",
+     "queries": [
+      "bluebell wood",
+      "bluebells forest",
+      "bluebells"
+     ],
+     "match": "bluebell|hyacinthoides",
+     "prompts": [
+      "a beech wood carpeted with bluebells",
+      "a woodland path lined with bluebells",
+      "bluebells and fresh green leaves in dappled light",
+      "a forest floor of blue flowers in spring"
+     ],
+     "cats": [
+      "Hyacinthoides non-scripta",
+      "Bluebell woods"
+     ]
+    },
+    {
+     "key": "gardens",
+     "name": "Spring Gardens",
+     "short": "SPRING GARDENS",
+     "queries": [
+      "spring garden",
+      "botanical garden spring",
+      "garden in bloom"
+     ],
+     "match": "garden",
+     "prompts": [
+      "a botanical garden in spring bloom",
+      "a cottage garden with flowering shrubs and a path",
+      "a formal garden with fresh green hedges and flower beds",
+      "a greenhouse entrance with potted spring flowers"
+     ],
+     "cats": [
+      "Spring in gardens",
+      "Gardens"
+     ]
+    },
+    {
+     "key": "lambs",
+     "name": "Spring Lambs",
+     "short": "SPRING LAMBS",
+     "queries": [
+      "lambs spring",
+      "lamb in field",
+      "sheep and lambs"
+     ],
+     "match": "\\blamb",
+     "prompts": [
+      "a lamb standing beside its mother in a green field",
+      "several lambs resting in the grass",
+      "a lamb in a pasture with a stone wall behind",
+      "ewes and lambs on a hillside"
+     ],
+     "cats": [
+      "Lambs",
+      "Sheep"
+     ]
+    },
+    {
+     "key": "ducklings",
+     "name": "Ducklings",
+     "short": "DUCKLINGS",
+     "queries": [
+      "ducklings",
+      "duck with ducklings",
+      "mallard ducklings"
+     ],
+     "match": "duckling|ducklings|mallard",
+     "prompts": [
+      "a mother duck leading ducklings across a pond",
+      "ducklings walking in a line on grass",
+      "ducklings at the edge of a lake",
+      "a mallard with her brood on a river"
+     ],
+     "cats": [
+      "Ducklings",
+      "Anas platyrhynchos"
+     ]
+    },
+    {
+     "key": "butterflies",
+     "name": "Butterflies",
+     "short": "BUTTERFLIES",
+     "queries": [
+      "butterfly on flower",
+      "butterfly spring",
+      "butterfly garden"
+     ],
+     "match": "butterfl|papilio|lepidoptera",
+     "prompts": [
+      "a butterfly resting on a pink flower",
+      "a butterfly on a meadow blossom, seen close up",
+      "a yellow butterfly on a leaf in a garden",
+      "a butterfly drinking from a wildflower"
+     ],
+     "cats": [
+      "Butterflies",
+      "Butterflies on flowers"
+     ]
+    },
+    {
+     "key": "rain",
+     "name": "Spring Rain",
+     "short": "SPRING RAIN",
+     "queries": [
+      "spring rain",
+      "rain shower street",
+      "rainy day park"
+     ],
+     "match": "\\brain|shower|wet",
+     "prompts": [
+      "a city street in light spring rain with umbrellas",
+      "raindrops on fresh green leaves",
+      "a wet park path under budding trees",
+      "a puddle reflecting blossoms after rain"
+     ],
+     "cats": [
+      "Rain",
+      "Rain in cities"
+     ]
+    },
+    {
+     "key": "meadows",
+     "name": "Green Hills",
+     "short": "GREEN HILLS",
+     "queries": [
+      "green hills spring",
+      "spring landscape",
+      "green pasture hills"
+     ],
+     "match": "green|spring|hill|pasture",
+     "prompts": [
+      "rolling green hills under a bright sky",
+      "a fresh green valley with a small village",
+      "a hillside pasture after the spring thaw",
+      "a country lane between green fields"
+     ],
+     "cats": [
+      "Hills",
+      "Spring landscapes"
+     ]
+    },
+    {
+     "key": "orchards",
+     "name": "Orchard Blossom",
+     "short": "ORCHARD BLOSSOM",
+     "queries": [
+      "apple blossom",
+      "orchard in bloom",
+      "blossoming orchard"
+     ],
+     "match": "blossom|orchard|apple|bloom",
+     "prompts": [
+      "an apple orchard in full white blossom",
+      "rows of blooming fruit trees in an orchard",
+      "a close branch of apple blossom",
+      "a farm lane lined with blossoming trees"
+     ],
+     "cats": [
+      "Apple blossoms",
+      "Orchards"
+     ]
+    }
+   ]
   }
  ]
 }
