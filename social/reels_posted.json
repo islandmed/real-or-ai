@@ -63,5 +63,6 @@
 {"post_date": "2026-12-01", "slot": "pm", "kind": "reel", "case": "2026-10-29", "round": 4, "theme": "abandoned", "video_id": "1494815125861130"},
 {"post_date": "2026-12-02", "slot": "am", "kind": "photo", "case": "2026-10-31", "round": 0, "theme": "gargoyles", "post_id": "1436699176184540_122127736857505076"},
 {"post_date": "2026-12-02", "slot": "pm", "kind": "reel", "case": "2026-10-24", "round": 2, "theme": "cornmazes", "video_id": "1156235040482761"},
-{"post_date": "2026-12-03", "slot": "am", "kind": "photo", "case": "2026-12-01", "round": 0, "theme": "cookies", "post_id": "1436699176184540_122128017213505076"}
+{"post_date": "2026-12-03", "slot": "am", "kind": "photo", "case": "2026-12-01", "round": 0, "theme": "cookies", "post_id": "1436699176184540_122128017213505076"},
+{"post_date": "2026-12-03", "slot": "pm", "kind": "reel", "case": "2026-12-01", "round": 1, "theme": "winterscenes", "video_id": "1155277293952692"}
 ]
