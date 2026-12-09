@@ -74,5 +74,6 @@
 {"post_date": "2026-12-07", "slot": "am", "kind": "photo", "case": "2026-12-05", "round": 0, "theme": "presents", "post_id": "1436699176184540_122129128695505076"},
 {"post_date": "2026-12-07", "slot": "pm", "kind": "reel", "case": "2026-12-05", "round": 1, "theme": "fireplaces", "video_id": "1989201468720235"},
 {"post_date": "2026-12-08", "slot": "am", "kind": "photo", "case": "2026-12-05", "round": 2, "theme": "lights", "post_id": "1436699176184540_122129406567505076"},
-{"post_date": "2026-12-08", "slot": "pm", "kind": "reel", "case": "2026-12-05", "round": 5, "theme": "reindeer", "video_id": "1122400724160979"}
+{"post_date": "2026-12-08", "slot": "pm", "kind": "reel", "case": "2026-12-05", "round": 5, "theme": "reindeer", "video_id": "1122400724160979"},
+{"post_date": "2026-12-09", "slot": "am", "kind": "photo", "case": "2026-12-07", "round": 2, "theme": "trees", "post_id": "1436699176184540_122129700519505076"}
 ]
