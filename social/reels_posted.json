@@ -80,5 +80,6 @@
 {"post_date": "2026-12-10", "slot": "am", "kind": "photo", "case": "2026-12-08", "round": 4, "theme": "cookies", "post_id": "1436699176184540_122130098883505076"},
 {"post_date": "2026-12-10", "slot": "pm", "kind": "reel", "case": "2026-12-08", "round": 3, "theme": "winterscenes", "video_id": "2655357534877307"},
 {"post_date": "2026-12-11", "slot": "am", "kind": "photo", "case": "2026-12-09", "round": 3, "theme": "wintercabins", "post_id": "1436699176184540_122130422361505076"},
-{"post_date": "2026-12-11", "slot": "pm", "kind": "reel", "case": "2026-12-09", "round": 4, "theme": "ornaments", "video_id": "1016379344351029"}
+{"post_date": "2026-12-11", "slot": "pm", "kind": "reel", "case": "2026-12-09", "round": 4, "theme": "ornaments", "video_id": "1016379344351029"},
+{"post_date": "2026-12-12", "slot": "am", "kind": "photo", "case": "2026-12-10", "round": 3, "theme": "candycanes", "post_id": "1436699176184540_122130722811505076"}
 ]
