@@ -95,5 +95,6 @@
 {"post_date": "2026-12-17", "slot": "pm", "kind": "reel", "case": "2026-12-15", "round": 3, "theme": "winterscenes", "video_id": "986011861040208"},
 {"post_date": "2026-12-18", "slot": "am", "kind": "photo", "case": "2026-12-16", "round": 5, "theme": "wintercabins", "post_id": "1436699176184540_122132381241505076"},
 {"post_date": "2026-12-18", "slot": "pm", "kind": "reel", "case": "2026-12-14", "round": 4, "theme": "ornaments", "video_id": "1688456809390798"},
-{"post_date": "2026-12-19", "slot": "am", "kind": "photo", "case": "2026-12-08", "round": 0, "theme": "candycanes", "post_id": "1436699176184540_122132685579505076"}
+{"post_date": "2026-12-19", "slot": "am", "kind": "photo", "case": "2026-12-08", "round": 0, "theme": "candycanes", "post_id": "1436699176184540_122132685579505076"},
+{"post_date": "2026-12-19", "slot": "pm", "kind": "reel", "case": "2026-12-15", "round": 4, "theme": "gingerbread", "video_id": "1481870503464824"}
 ]
