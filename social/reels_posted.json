@@ -115,5 +115,6 @@
 {"post_date": "2026-12-27", "slot": "pm", "kind": "reel", "case": "2026-12-24", "round": 2, "theme": "wreaths", "video_id": "3701338590034677"},
 {"post_date": "2026-12-28", "slot": "am", "kind": "photo", "case": "2026-12-25", "round": 0, "theme": "presents", "post_id": "1436699176184540_122135121849505076"},
 {"post_date": "2026-12-28", "slot": "pm", "kind": "reel", "case": "2026-12-02", "round": 4, "theme": "fireplaces", "video_id": "1431129762214435"},
-{"post_date": "2026-12-29", "slot": "am", "kind": "photo", "case": "2026-12-27", "round": 5, "theme": "lights", "post_id": "1436699176184540_122135393253505076"}
+{"post_date": "2026-12-29", "slot": "am", "kind": "photo", "case": "2026-12-27", "round": 5, "theme": "lights", "post_id": "1436699176184540_122135393253505076"},
+{"post_date": "2026-12-29", "slot": "pm", "kind": "reel", "case": "2026-12-25", "round": 5, "theme": "reindeer", "video_id": "1819991236125804"}
 ]
