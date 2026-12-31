@@ -118,5 +118,6 @@
 {"post_date": "2026-12-29", "slot": "am", "kind": "photo", "case": "2026-12-27", "round": 5, "theme": "lights", "post_id": "1436699176184540_122135393253505076"},
 {"post_date": "2026-12-29", "slot": "pm", "kind": "reel", "case": "2026-12-25", "round": 5, "theme": "reindeer", "video_id": "1819991236125804"},
 {"post_date": "2026-12-30", "slot": "am", "kind": "photo", "case": "2026-12-27", "round": 2, "theme": "trees", "post_id": "1436699176184540_122135636637505076"},
-{"post_date": "2026-12-30", "slot": "pm", "kind": "reel", "case": "2026-12-28", "round": 5, "theme": "markets", "video_id": "3296574103867966"}
+{"post_date": "2026-12-30", "slot": "pm", "kind": "reel", "case": "2026-12-28", "round": 5, "theme": "markets", "video_id": "3296574103867966"},
+{"post_date": "2026-12-31", "slot": "am", "kind": "photo", "case": "2026-12-28", "round": 0, "theme": "cookies", "post_id": "1436699176184540_122135870919505076"}
 ]
