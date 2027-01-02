@@ -122,5 +122,6 @@
 {"post_date": "2026-12-31", "slot": "am", "kind": "photo", "case": "2026-12-28", "round": 0, "theme": "cookies", "post_id": "1436699176184540_122135870919505076"},
 {"post_date": "2026-12-31", "slot": "pm", "kind": "reel", "case": "2026-12-28", "round": 3, "theme": "winterscenes", "video_id": "1543719660946193"},
 {"post_date": "2027-01-01", "slot": "am", "kind": "photo", "case": "2026-10-30", "round": 5, "theme": "candles", "post_id": "1436699176184540_122136085707505076"},
-{"post_date": "2027-01-01", "slot": "pm", "kind": "reel", "case": "2026-10-19", "round": 5, "theme": "scarecrows", "video_id": "1695539288988596"}
+{"post_date": "2027-01-01", "slot": "pm", "kind": "reel", "case": "2026-10-19", "round": 5, "theme": "scarecrows", "video_id": "1695539288988596"},
+{"post_date": "2027-01-02", "slot": "am", "kind": "photo", "case": "2026-10-29", "round": 0, "theme": "costumes", "post_id": "1436699176184540_122136322203505076"}
 ]
